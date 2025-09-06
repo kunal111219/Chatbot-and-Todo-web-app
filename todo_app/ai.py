@@ -3,7 +3,7 @@ from typing import List
 import openai
 from dotenv import load_dotenv
 
-load_dotenv()  # Make sure this is called before using os.getenv
+load_dotenv() 
 
 def can_use_ai() -> bool:
     return bool(os.getenv("OPENAI_API_KEY"))

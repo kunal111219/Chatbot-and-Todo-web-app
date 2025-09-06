@@ -18,7 +18,6 @@ with st.sidebar:
     if not can_use_ai():
         st.info("Set OPENAI_API_KEY to enable AI features.", icon="🔑")
 
-# Add task
 with st.expander("➕ Add a new task", expanded=True):
     with st.form("add_task"):
         c1, c2 = st.columns([2, 1])
@@ -38,7 +37,6 @@ with st.expander("➕ Add a new task", expanded=True):
             else:
                 st.warning("Title is required.")
 
-# List & manage tasks
 tasks = list_tasks()
 def apply_filters(ts):
     out = ts
@@ -79,7 +77,6 @@ for t in apply_filters(tasks):
 
         with c4:
             if st.button("💾 Save", key=f"save-{t['id']}"):
-                # Parse edited title/desc
                 raw = st.session_state.get(f"edit-{t['id']}","").split("\n", 1)
                 new_title = raw[0].strip() if raw else t["title"]
                 new_desc = raw[1].strip() if len(raw) > 1 else t.get("description","")
