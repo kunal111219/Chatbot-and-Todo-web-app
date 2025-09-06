@@ -1,0 +1,52 @@
+programs:
+  - name: "Iron Lady Leadership Accelerator"
+    duration: "12 weeks"
+    mode: "Online (Live + Self-paced)"
+    certificate: "Yes, upon successful completion"
+    mentors: ["Industry Leaders", "Certified Leadership Coaches"]
+  - name: "Women in Leadership Foundations"
+    duration: "6 weeks"
+    mode: "Online (Live)"
+    certificate: "Yes"
+    mentors: ["Iron Lady Faculty", "Guest Mentors"]
+  - name: "Executive Presence Bootcamp"
+    duration: "4 weeks"
+    mode: "Hybrid (Online + In-person workshops)"
+    certificate: "Yes"
+    mentors: ["Executive Coaches", "Communication Experts"]
+
+faqs:
+  - question: "What programs does Iron Lady offer?"
+    answer: |
+      Iron Lady offers multiple leadership tracks focused on women’s career growth:
+      • Leadership Accelerator (12 weeks, online – live + self-paced)
+      • Women in Leadership Foundations (6 weeks, online live)
+      • Executive Presence Bootcamp (4 weeks, hybrid)
+      Each program includes coaching, projects, and a verified certificate.
+    keywords: ["program", "programs", "offer", "courses", "track", "tracks"]
+
+  - question: "What is the program duration?"
+    answer: |
+      Durations vary by program:
+      • Leadership Accelerator: 12 weeks
+      • Women in Leadership Foundations: 6 weeks
+      • Executive Presence Bootcamp: 4 weeks
+      Refer to each program page for detailed weekly schedules.
+    keywords: ["duration", "how long", "weeks", "length"]
+
+  - question: "Is the program online or offline?"
+    answer: |
+      Most Iron Lady programs are delivered online via live sessions and self‑paced modules.
+      Some formats (like the Executive Presence Bootcamp) include in‑person workshops (hybrid).
+    keywords: ["online", "offline", "mode", "format", "hybrid"]
+
+  - question: "Are certificates provided?"
+    answer: |
+      Yes. A verified digital certificate is awarded on successful completion of the program requirements.
+    keywords: ["certificate", "certificates", "certification", "credential"]
+
+  - question: "Who are the mentors/coaches?"
+    answer: |
+      Sessions are led by experienced leadership coaches, faculty, and invited industry experts.
+      Mentor rosters may vary by cohort.
+    keywords: ["mentor", "mentors", "coach", "coaches", "faculty", "trainer"]
